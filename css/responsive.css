@@ -1,0 +1,26 @@
+﻿@media (min-width: 40rem) {
+  .wrap {width:min(calc(100% - 3rem),var(--wrap))}
+  .cards,.footer-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width: 48rem) {
+  .wrap {width:min(calc(100% - 4rem),var(--wrap))}
+  .hero-grid,.split,.featured {grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+  .hero-grid {padding-block:clamp(3rem,6vw,6rem)}
+  .contact-grid {grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .cta {grid-template-columns:minmax(0,1fr) auto}
+}
+@media (min-width: 64rem) {
+  .cards {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards.two {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid {grid-template-columns:1.25fr .8fr 1fr 1fr}
+}
+@media (min-width: 74rem) {
+  .nav-shell {flex-wrap:nowrap}
+  nav {width:auto}
+  nav ul {flex-direction:row;align-items:center;gap:clamp(.4rem,1vw,1.2rem)}
+  nav a:not(.button) {padding-inline:.15rem}
+  nav .button {margin-left:.35rem}
+}
+@media (width < 74rem) {
+  .has-js #primary-nav:not(.menu-open) {display:none}
+}

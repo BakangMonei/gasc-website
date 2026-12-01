@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gasc.example/sitemap.xml
