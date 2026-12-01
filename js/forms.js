@@ -1,5 +1,14 @@
 ﻿'use strict';
 
+window.addEventListener('load', () => {
+  if (!document.querySelector('#enquiry')) return;
+  else {
+    const form = document.querySelector('#enquiry');
+    const check = document.querySelector('#check-enquiry');
+    const status = form.querySelector('.form-status');
+    const fields = [...form.querySelectorAll('[required]')];
+  }
+});
 const form = document.querySelector('#enquiry');
 const check = document.querySelector('#check-enquiry');
 const status = form.querySelector('.form-status');
